@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Science Academy | Admin Panel</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+
+    <div class="admin-container">
+        <header class="admin-header">
+            <h2>Modern Science of Bhota - Admin Panel</h2>
+            <p>Generate clean HTML code blocks for new notes instantly.</p>
+        </header>
+
+        <main class="admin-main">
+            <!-- Input Form Section -->
+            <section class="form-section">
+                <h3>Add New Note Details</h3>
+                <form id="noteForm">
+                    <div class="form-group">
+                        <label for="classSelect">Target Class</label>
+                        <select id="classSelect" required>
+                            <option value="Class 9th">Class 9th</option>
+                            <option value="Class 10th">Class 10th</option>
+                            <option value="Class 11th">Class 11th (FSc P1)</option>
+                            <option value="Class 12th">Class 12th (FSc P2)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="noteTitle">Subject & Chapter Title</label>
+                        <input type="text" id="noteTitle" placeholder="e.g., Physics - Chapter 2" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="noteDesc">Short Description</label>
+                        <textarea id="noteDesc" rows="3" placeholder="e.g., Kinematics. Complete solved numericals and short questions." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notePrice">Price (PKR)</label>
+                        <input type="number" id="notePrice" placeholder="e.g., 150" required>
+                    </div>
+
+                    <button type="submit" class="gen-btn">Generate HTML Code</button>
+                </form>
+            </section>
+
+            <!-- Output Box Section -->
+            <section class="output-section">
+                <h3>Generated HTML Code</h3>
+                <p>Copy this code block and paste it inside the correct class grid in your <code>index.html</code> file.</p>
+                <textarea id="codeOutput" readonly placeholder="Your generated code will appear here..."></textarea>
+                <button id="copyBtn" class="copy-btn" onclick="copyToClipboard()">Copy Code</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
